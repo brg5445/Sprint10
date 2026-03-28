@@ -1,10 +1,6 @@
-from django.urls import path, include
+from django.urls import include  # убрали path
 from rest_framework.routers import DefaultRouter
-from rest_framework_simplejwt.views import (
-    TokenObtainPairView,
-    TokenRefreshView,
-    TokenVerifyView
-)
+from rest_framework_simplejwt.views import TokenObtainPairView, TokenRefreshView, TokenVerifyView
 
 from .views import PostViewSet, CommentViewSet, GroupViewSet, FollowViewSet
 
